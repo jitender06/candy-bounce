@@ -27,6 +27,9 @@
         "android.permission.READ_EXTERNAL_STORAGE",
         "android.permission.WRITE_EXTERNAL_STORAGE",
         "android.permission.RECORD_AUDIO"
+      ],
+      "permissions": [
+        "android.permission.MODIFY_AUDIO_SETTINGS"
       ]
     },
     "web": {
@@ -50,6 +53,17 @@
           "backgroundColor": "#b48af4"
         }
       ]
-    ]
+    ],
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "c77b5c95-ed14-4dc9-bbe3-33087e9f2d37"
+      }
+    },
+    "owner": "coderschain"
   }
 }
