@@ -1,8 +1,4 @@
-import { registerRootComponent } from 'expo';
+import "expo-router/entry";
 
-import App from './App';
-
-// registerRootComponent calls AppRegistry.registerComponent('main', () => App);
-// It also ensures that whether you load the app in Expo Go or in a native build,
-// the environment is set up appropriately
-registerRootComponent(App);
+// Register the offline notices as an asset without opening them in the UI.
+require("./assets/THIRD_PARTY_NOTICES.txt");
